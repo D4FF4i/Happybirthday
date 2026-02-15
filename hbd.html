@@ -1,0 +1,262 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style> 
+  .card p {
+  text-align: left;
+  font-size: 0.98em;
+  letter-spacing: 0.3px;
+  line-height: 1.8;
+  background: rgba(255,255,255,0.08);
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin: 10px 0;
+  animation: fadeText 1.5s ease;
+  color: #000; /* warna hitam */
+}
+
+/* Efek muncul pelan */
+@keyframes fadeText {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Efek hover halus */
+.card p:hover {
+  background: rgba(255,255,255,0.15);
+  transition: 0.3s ease;
+}
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      padding: 30px 20px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 420px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      animation: fadeIn 2s ease;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 5px;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-top: 0;
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin: 15px 0;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+      height: 140px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    p {
+      font-size: 1em;
+      line-height: 1.7;
+      margin: 12px 0;
+    }
+
+    .heart {
+      font-size: 2em;
+      animation: pulse 1s infinite;
+      margin: 10px 0;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 0.9em;
+      opacity: 0.8;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .love {
+      position: absolute;
+      bottom: -20px;
+      font-size: 20px;
+      animation: float 6s linear infinite;
+      color: rgba(255,255,255,0.7);
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) translateX(0); opacity: 1; }
+      100% { transform: translateY(-120vh) translateX(50px); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🎉 Happy Birthday 🎂</h1>
+    <h2>Untuk Kamu yang Pernah Jadi Rumah</h2>
+    <p>jangan lupa diklik yaa lagunyaa dan jangan lupa dibaca yaa 😊</p>
+    <audio controls>
+      <source src="lagu3.mp3" type="audio/mpeg"
+    </audio>
+   
+
+    <!-- GALERI 7 FOTO -->
+    <div class="gallery">
+      <img src="foto1.jpg" alt="Kenangan 1">
+      <img src="foto2.jpg" alt="Kenangan 2">
+      <img src="foto3.jpg" alt="Kenangan 3">
+      <img src="foto4.jpg" alt="Kenangan 4">
+      <img src="foto5.jpg" alt="Kenangan 5">
+      <img src="foto6.jpg" alt="Kenangan 6">
+      <img src="foto7.jpg" alt="Kenangan 7">
+      <img src="foto8.jpg" alt="kenangan 8">
+    </div>
+
+    <div class="heart">❤️</div>
+
+    <p>
+      Hari ini kamu bertambah satu tahun lagi.  
+      Mungkin kita sudah tidak berjalan di jalan yang sama,  
+      tapi doaku masih selalu menuju ke arahmu.
+    </p>
+
+    <p>
+      Terima kasih sudah pernah hadir di hidupku,  
+      membuat hari-hariku penuh warna,  
+      tawa, cerita, dan kenangan yang tak mudah hilang.
+    </p>
+
+    <p>
+      Kita memang tak lagi saling menggenggam,  
+      tapi aku percaya…  
+      kamu pantas mendapatkan kebahagiaan yang lebih besar.
+    </p>
+
+    <p>
+      Semoga di usia barumu ini,  
+      kamu makin kuat, makin tenang,  
+      dan dikelilingi orang-orang yang tulus mencintaimu.
+    </p>
+
+    <p>
+      Jika suatu hari kamu mengingatku,  
+      ingatlah kita pernah saling belajar tentang arti sayang,  
+      dan itu sudah cukup indah untuk dikenang.
+    </p>
+    
+    <p>
+  Kadang aku masih ingat caramu tertawa,  
+  caramu bercerita tentang hal-hal kecil,  
+  dan caramu membuat dunia terasa lebih ringan.
+</p>
+
+<p>
+  Meski sekarang kita hanya dua orang asing dengan kenangan yang sama,  
+  aku tetap bersyukur pernah mengenalmu sedalam itu.
+</p>
+
+<p>
+  Tidak semua cerita harus berakhir bersama,  
+  tapi setiap cerita yang tulus selalu punya tempat di hati.
+</p>
+
+<p>
+  Di hari ulang tahunmu ini,  
+  aku tidak meminta apa-apa darimu…  
+  selain satu hal: semoga hidupmu penuh dengan damai.
+</p>
+
+<p>
+  Semoga langkahmu ke depan lebih tenang,  
+  lebih yakin, dan lebih bahagia dari kemarin.
+</p>
+
+<p>
+ 
+  aku harap orang baru itu menjagamu lebih baik dari caraku dulu.
+</p>
+
+<p>
+  Dan jika suatu hari kamu lelah,  
+  semoga kamu selalu menemukan alasan untuk tetap bertahan.
+</p>
+
+<p>
+  Terima kasih sudah pernah membuatku merasa berarti,  
+  meski sekarang kita tidak lagi saling memiliki.
+</p>
+
+<p>
+  Selamat ulang tahun, ya…  
+  untuk seseorang yang pernah jadi segalanya dalam diamku.
+</p>
+
+    <div class="footer">
+      — Dari seseorang yang pernah benar-benar peduli 💫
+    </div>
+  </div>
+
+  <script>
+    function createLove() {
+      const love = document.createElement("div");
+      love.classList.add("love");
+      love.innerHTML = "❤️";
+      love.style.left = Math.random() * 100 + "vw";
+      love.style.animationDuration = (Math.random() * 3 + 3) + "s";
+      document.body.appendChild(love);
+
+      setTimeout(() => {
+        love.remove();
+      }, 6000);
+    }
+
+    setInterval(createLove, 300);
+  </script>
+
+</body>
+</html>
